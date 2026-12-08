@@ -711,19 +711,35 @@
         "date_published_source": "download_page",
         "content_sha256": "7decd1fcafcdccd804be1cb7a93a97e5fea2ef5202f157a3426aed724a524117"
       }
+    },
+    {
+      "date": "2026-12-08",
+      "timestamp": "2026-12-08T16:48:23.962095+00:00",
+      "status": "success",
+      "change_number": 429,
+      "changes_detected": 93,
+      "total_services": 3398,
+      "total_ip_ranges": 104009,
+      "skipped_change_numbers": [],
+      "metadata": {
+        "version": "2026.11.30",
+        "date_published": "12/8/2026",
+        "date_published_source": "download_page",
+        "content_sha256": "aab1d671701ce068eb73032a5a50ebafbcfe3acb71f06da88574ff72886c51a3"
+      }
     }
   ],
   "coverage": {
     "first_collection": "2025-10-08",
-    "latest_collection": "2026-11-24",
-    "total_runs": 62,
-    "expected_runs": 60,
+    "latest_collection": "2026-12-08",
+    "total_runs": 63,
+    "expected_runs": 62,
     "missing_weeks": [],
     "missing_dates": [],
     "missing_count": 0,
     "coverage_pct": 100.0,
     "failed_attempts": 0,
-    "last_attempt": "2026-11-24T15:56:43.072532+00:00",
+    "last_attempt": "2026-12-08T16:48:23.962095+00:00",
     "note": "A week counts as missing only when no collection succeeded in it and the next collection skipped a Microsoft changeNumber. Weeks in which Microsoft published nothing are not gaps."
   }
 }
