@@ -1,0 +1,42 @@
+{
+  "schema_version": 2,
+  "date": "2026-12-09",
+  "baseline": false,
+  "changes": [],
+  "total_changes": 0,
+  "metadata_changes": [],
+  "generated_at": "2026-12-09T19:01:28.931970+00:00",
+  "metadata": {
+    "version": "2026.12.07",
+    "date_published": "12/8/2026",
+    "date_published_source": "download_page",
+    "source_url": "https://download.microsoft.com/download/7/1/d/71d86715-5596-4529-9b13-da13a5de5b63/ServiceTags_Public_20261207.json",
+    "content_sha256": "5441cba8d2c6f5b6cfb8f41e76e0190c09d9dba39c89a8daf0ea9d6cb160cfe1",
+    "retrieved_at": "2026-12-09T19:01:28.820110+00:00"
+  },
+  "comparison": {
+    "previous_snapshot": "2026-12-08",
+    "current_snapshot": "2026-12-09",
+    "previous_change_number": 429,
+    "current_change_number": 430,
+    "skipped_change_numbers": [],
+    "reproducible": true,
+    "previous_membership_total": 104009,
+    "current_membership_total": 104009,
+    "added_memberships": 0,
+    "removed_memberships": 0,
+    "net_memberships": 0,
+    "balanced": true,
+    "coverage": {
+      "ipv4": {
+        "added_addresses": 0,
+        "removed_addresses": 0
+      },
+      "ipv6": {
+        "added_slash64s": 0.0,
+        "removed_slash64s": 0.0
+      }
+    }
+  },
+  "message": "No changes detected this week"
+}
