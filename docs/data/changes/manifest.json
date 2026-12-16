@@ -1,12 +1,25 @@
 {
   "schema_version": 2,
-  "generated": "2026-12-09T19:01:29.067940+00:00",
-  "total_files": 63,
+  "generated": "2026-12-16T16:01:50.909693+00:00",
+  "total_files": 64,
   "date_range": {
     "oldest": "2025-10-08",
-    "newest": "2026-12-09"
+    "newest": "2026-12-16"
   },
   "files": [
+    {
+      "date": "2026-12-16",
+      "filename": "2026-12-16-changes.json",
+      "size": 208673,
+      "change_number": 431,
+      "baseline": false,
+      "total_changes": 109,
+      "schema_version": 2,
+      "added_memberships": 626,
+      "removed_memberships": 3752,
+      "skipped_change_numbers": [],
+      "reproducible": true
+    },
     {
       "date": "2026-12-09",
       "filename": "2026-12-09-changes.json",
