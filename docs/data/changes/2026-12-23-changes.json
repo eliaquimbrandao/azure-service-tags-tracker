@@ -1,0 +1,1253 @@
+{
+  "schema_version": 2,
+  "date": "2026-12-23",
+  "baseline": false,
+  "changes": [
+    {
+      "type": "ip_changes",
+      "service": "AzureSecurityCenter",
+      "region": "",
+      "system_service": "AzureSecurityCenter",
+      "added_prefixes": [
+        "172.129.202.160/27",
+        "172.151.132.128/27",
+        "172.151.132.160/29",
+        "172.176.17.40/29",
+        "172.176.17.64/27",
+        "4.208.161.200/29",
+        "72.145.145.176/29",
+        "72.145.146.152/29",
+        "72.145.146.192/27",
+        "72.145.146.64/27",
+        "72.145.20.40/29",
+        "72.145.66.32/27",
+        "9.132.115.72/29",
+        "9.132.115.96/27",
+        "9.132.118.64/27",
+        "9.132.118.8/29"
+      ],
+      "removed_prefixes": [],
+      "added_count": 16,
+      "removed_count": 0,
+      "coverage": {
+        "ipv4": {
+          "added_addresses": 320,
+          "removed_addresses": 0
+        },
+        "ipv6": {
+          "added_slash64s": 0.0,
+          "removed_slash64s": 0.0
+        }
+      },
+      "classification": "expansion"
+    },
+    {
+      "type": "ip_changes",
+      "service": "PowerBI",
+      "region": "",
+      "system_service": "PowerBI",
+      "added_prefixes": [
+        "74.151.101.0/26"
+      ],
+      "removed_prefixes": [],
+      "added_count": 1,
+      "removed_count": 0,
+      "coverage": {
+        "ipv4": {
+          "added_addresses": 64,
+          "removed_addresses": 0
+        },
+        "ipv6": {
+          "added_slash64s": 0.0,
+          "removed_slash64s": 0.0
+        }
+      },
+      "classification": "expansion"
+    },
+    {
+      "type": "ip_changes",
+      "service": "AzureSecurityCenter.CentralUS",
+      "region": "centralus",
+      "system_service": "AzureSecurityCenter",
+      "added_prefixes": [
+        "9.132.115.72/29",
+        "9.132.115.96/27",
+        "9.132.118.64/27",
+        "9.132.118.8/29"
+      ],
+      "removed_prefixes": [],
+      "added_count": 4,
+      "removed_count": 0,
+      "coverage": {
+        "ipv4": {
+          "added_addresses": 80,
+          "removed_addresses": 0
+        },
+        "ipv6": {
+          "added_slash64s": 0.0,
+          "removed_slash64s": 0.0
+        }
+      },
+      "classification": "expansion"
+    },
+    {
+      "type": "ip_changes",
+      "service": "AzureSecurityCenter.EastUS2",
+      "region": "eastus2",
+      "system_service": "AzureSecurityCenter",
+      "added_prefixes": [
+        "172.151.132.128/27",
+        "172.151.132.160/29",
+        "172.176.17.40/29",
+        "172.176.17.64/27"
+      ],
+      "removed_prefixes": [],
+      "added_count": 4,
+      "removed_count": 0,
+      "coverage": {
+        "ipv4": {
+          "added_addresses": 80,
+          "removed_addresses": 0
+        },
+        "ipv6": {
+          "added_slash64s": 0.0,
+          "removed_slash64s": 0.0
+        }
+      },
+      "classification": "expansion"
+    },
+    {
+      "type": "ip_changes",
+      "service": "AzureSecurityCenter.NorthEurope",
+      "region": "northeurope",
+      "system_service": "AzureSecurityCenter",
+      "added_prefixes": [
+        "172.129.202.160/27",
+        "4.208.161.200/29",
+        "72.145.20.40/29",
+        "72.145.66.32/27"
+      ],
+      "removed_prefixes": [],
+      "added_count": 4,
+      "removed_count": 0,
+      "coverage": {
+        "ipv4": {
+          "added_addresses": 80,
+          "removed_addresses": 0
+        },
+        "ipv6": {
+          "added_slash64s": 0.0,
+          "removed_slash64s": 0.0
+        }
+      },
+      "classification": "expansion"
+    },
+    {
+      "type": "ip_changes",
+      "service": "AzureSecurityCenter.WestEurope",
+      "region": "westeurope",
+      "system_service": "AzureSecurityCenter",
+      "added_prefixes": [
+        "72.145.145.176/29",
+        "72.145.146.152/29",
+        "72.145.146.192/27",
+        "72.145.146.64/27"
+      ],
+      "removed_prefixes": [],
+      "added_count": 4,
+      "removed_count": 0,
+      "coverage": {
+        "ipv4": {
+          "added_addresses": 80,
+          "removed_addresses": 0
+        },
+        "ipv6": {
+          "added_slash64s": 0.0,
+          "removed_slash64s": 0.0
+        }
+      },
+      "classification": "expansion"
+    },
+    {
+      "type": "ip_changes",
+      "service": "Storage.EastUS2EUAP",
+      "region": "eastus2euap",
+      "system_service": "AzureStorage",
+      "added_prefixes": [
+        "57.163.124.0/23"
+      ],
+      "removed_prefixes": [],
+      "added_count": 1,
+      "removed_count": 0,
+      "coverage": {
+        "ipv4": {
+          "added_addresses": 512,
+          "removed_addresses": 0
+        },
+        "ipv6": {
+          "added_slash64s": 0.0,
+          "removed_slash64s": 0.0
+        }
+      },
+      "classification": "expansion"
+    },
+    {
+      "type": "ip_changes",
+      "service": "Storage.GermanyWestCentral",
+      "region": "germanywc",
+      "system_service": "AzureStorage",
+      "added_prefixes": [
+        "57.163.136.0/23"
+      ],
+      "removed_prefixes": [],
+      "added_count": 1,
+      "removed_count": 0,
+      "coverage": {
+        "ipv4": {
+          "added_addresses": 512,
+          "removed_addresses": 0
+        },
+        "ipv6": {
+          "added_slash64s": 0.0,
+          "removed_slash64s": 0.0
+        }
+      },
+      "classification": "expansion"
+    },
+    {
+      "type": "ip_changes",
+      "service": "Storage.NorthCentralUS",
+      "region": "northcentralus",
+      "system_service": "AzureStorage",
+      "added_prefixes": [
+        "145.190.214.0/24"
+      ],
+      "removed_prefixes": [],
+      "added_count": 1,
+      "removed_count": 0,
+      "coverage": {
+        "ipv4": {
+          "added_addresses": 256,
+          "removed_addresses": 0
+        },
+        "ipv6": {
+          "added_slash64s": 0.0,
+          "removed_slash64s": 0.0
+        }
+      },
+      "classification": "expansion"
+    },
+    {
+      "type": "ip_changes",
+      "service": "Storage.SoutheastUS5",
+      "region": "southeastus5",
+      "system_service": "AzureStorage",
+      "added_prefixes": [
+        "145.190.215.0/24",
+        "57.163.130.0/23",
+        "57.163.132.0/23"
+      ],
+      "removed_prefixes": [],
+      "added_count": 3,
+      "removed_count": 0,
+      "coverage": {
+        "ipv4": {
+          "added_addresses": 1280,
+          "removed_addresses": 0
+        },
+        "ipv6": {
+          "added_slash64s": 0.0,
+          "removed_slash64s": 0.0
+        }
+      },
+      "classification": "expansion"
+    },
+    {
+      "type": "ip_changes",
+      "service": "Storage.WestUS2",
+      "region": "westus2",
+      "system_service": "AzureStorage",
+      "added_prefixes": [
+        "57.163.126.0/23"
+      ],
+      "removed_prefixes": [],
+      "added_count": 1,
+      "removed_count": 0,
+      "coverage": {
+        "ipv4": {
+          "added_addresses": 512,
+          "removed_addresses": 0
+        },
+        "ipv6": {
+          "added_slash64s": 0.0,
+          "removed_slash64s": 0.0
+        }
+      },
+      "classification": "expansion"
+    },
+    {
+      "type": "ip_changes",
+      "service": "Storage.WestUS3",
+      "region": "westus3",
+      "system_service": "AzureStorage",
+      "added_prefixes": [
+        "57.163.128.0/23"
+      ],
+      "removed_prefixes": [],
+      "added_count": 1,
+      "removed_count": 0,
+      "coverage": {
+        "ipv4": {
+          "added_addresses": 512,
+          "removed_addresses": 0
+        },
+        "ipv6": {
+          "added_slash64s": 0.0,
+          "removed_slash64s": 0.0
+        }
+      },
+      "classification": "expansion"
+    },
+    {
+      "type": "ip_changes",
+      "service": "PowerBI.EastUS2EUAP",
+      "region": "eastus2euap",
+      "system_service": "PowerBI",
+      "added_prefixes": [
+        "74.151.101.0/26"
+      ],
+      "removed_prefixes": [],
+      "added_count": 1,
+      "removed_count": 0,
+      "coverage": {
+        "ipv4": {
+          "added_addresses": 64,
+          "removed_addresses": 0
+        },
+        "ipv6": {
+          "added_slash64s": 0.0,
+          "removed_slash64s": 0.0
+        }
+      },
+      "classification": "expansion"
+    },
+    {
+      "type": "ip_changes",
+      "service": "AzureCloud.australiacentral2",
+      "region": "australiacentral2",
+      "system_service": "",
+      "added_prefixes": [
+        "2603:1063:52::/56",
+        "52.123.233.0/24"
+      ],
+      "removed_prefixes": [],
+      "added_count": 2,
+      "removed_count": 0,
+      "coverage": {
+        "ipv4": {
+          "added_addresses": 256,
+          "removed_addresses": 0
+        },
+        "ipv6": {
+          "added_slash64s": 256.0,
+          "removed_slash64s": 0.0
+        }
+      },
+      "classification": "expansion"
+    },
+    {
+      "type": "ip_changes",
+      "service": "AzureCloud.australiacentral",
+      "region": "australiacentral",
+      "system_service": "",
+      "added_prefixes": [
+        "2603:1063:51::/56",
+        "52.123.232.0/24"
+      ],
+      "removed_prefixes": [],
+      "added_count": 2,
+      "removed_count": 0,
+      "coverage": {
+        "ipv4": {
+          "added_addresses": 256,
+          "removed_addresses": 0
+        },
+        "ipv6": {
+          "added_slash64s": 256.0,
+          "removed_slash64s": 0.0
+        }
+      },
+      "classification": "expansion"
+    },
+    {
+      "type": "ip_changes",
+      "service": "AzureCloud.australiaeast",
+      "region": "australiaeast",
+      "system_service": "",
+      "added_prefixes": [
+        "40.120.179.80/29",
+        "40.120.179.88/31"
+      ],
+      "removed_prefixes": [
+        "40.120.179.80/30"
+      ],
+      "added_count": 2,
+      "removed_count": 1,
+      "coverage": {
+        "ipv4": {
+          "added_addresses": 6,
+          "removed_addresses": 0
+        },
+        "ipv6": {
+          "added_slash64s": 0.0,
+          "removed_slash64s": 0.0
+        }
+      },
+      "classification": "expansion"
+    },
+    {
+      "type": "ip_changes",
+      "service": "AzureCloud.austriaeast",
+      "region": "austriaeast",
+      "system_service": "",
+      "added_prefixes": [
+        "2603:1063:54::/56",
+        "52.123.235.0/24",
+        "74.148.0.0/16"
+      ],
+      "removed_prefixes": [
+        "74.148.0.0/17"
+      ],
+      "added_count": 3,
+      "removed_count": 1,
+      "coverage": {
+        "ipv4": {
+          "added_addresses": 33024,
+          "removed_addresses": 0
+        },
+        "ipv6": {
+          "added_slash64s": 256.0,
+          "removed_slash64s": 0.0
+        }
+      },
+      "classification": "expansion"
+    },
+    {
+      "type": "ip_changes",
+      "service": "AzureCloud.belgiumcentral",
+      "region": "belgiumcentral",
+      "system_service": "",
+      "added_prefixes": [
+        "2603:1063:4f::/56",
+        "52.123.230.0/24",
+        "74.152.0.0/16"
+      ],
+      "removed_prefixes": [
+        "74.152.0.0/17"
+      ],
+      "added_count": 3,
+      "removed_count": 1,
+      "coverage": {
+        "ipv4": {
+          "added_addresses": 33024,
+          "removed_addresses": 0
+        },
+        "ipv6": {
+          "added_slash64s": 256.0,
+          "removed_slash64s": 0.0
+        }
+      },
+      "classification": "expansion"
+    },
+    {
+      "type": "ip_changes",
+      "service": "AzureCloud.canadacentral",
+      "region": "canadacentral",
+      "system_service": "",
+      "added_prefixes": [
+        "40.120.186.128/27",
+        "40.120.186.160/31",
+        "9.173.0.0/17"
+      ],
+      "removed_prefixes": [
+        "40.120.186.128/29",
+        "40.120.186.136/30",
+        "40.120.186.140/31"
+      ],
+      "added_count": 3,
+      "removed_count": 3,
+      "coverage": {
+        "ipv4": {
+          "added_addresses": 32788,
+          "removed_addresses": 0
+        },
+        "ipv6": {
+          "added_slash64s": 0.0,
+          "removed_slash64s": 0.0
+        }
+      },
+      "classification": "expansion"
+    },
+    {
+      "type": "ip_changes",
+      "service": "AzureCloud.centraluseuap",
+      "region": "centraluseuap",
+      "system_service": "",
+      "added_prefixes": [
+        "2603:1063:57::/56",
+        "52.123.239.0/24"
+      ],
+      "removed_prefixes": [],
+      "added_count": 2,
+      "removed_count": 0,
+      "coverage": {
+        "ipv4": {
+          "added_addresses": 256,
+          "removed_addresses": 0
+        },
+        "ipv6": {
+          "added_slash64s": 256.0,
+          "removed_slash64s": 0.0
+        }
+      },
+      "classification": "expansion"
+    },
+    {
+      "type": "ip_changes",
+      "service": "AzureCloud.centralus",
+      "region": "centralus",
+      "system_service": "",
+      "added_prefixes": [
+        "2603:1030:9:900::/59",
+        "2603:1030:9:920::/63",
+        "57.157.46.0/28",
+        "57.157.46.16/29",
+        "9.149.0.0/17"
+      ],
+      "removed_prefixes": [
+        "2603:1030:9:900::/60",
+        "2603:1030:9:910::/61",
+        "2603:1030:9:918::/62",
+        "57.157.46.0/29",
+        "57.157.46.8/30"
+      ],
+      "added_count": 5,
+      "removed_count": 5,
+      "coverage": {
+        "ipv4": {
+          "added_addresses": 32780,
+          "removed_addresses": 0
+        },
+        "ipv6": {
+          "added_slash64s": 6.0,
+          "removed_slash64s": 0.0
+        }
+      },
+      "classification": "expansion"
+    },
+    {
+      "type": "ip_changes",
+      "service": "AzureCloud.chilec",
+      "region": "chilec",
+      "system_service": "",
+      "added_prefixes": [
+        "9.140.0.0/17"
+      ],
+      "removed_prefixes": [],
+      "added_count": 1,
+      "removed_count": 0,
+      "coverage": {
+        "ipv4": {
+          "added_addresses": 32768,
+          "removed_addresses": 0
+        },
+        "ipv6": {
+          "added_slash64s": 0.0,
+          "removed_slash64s": 0.0
+        }
+      },
+      "classification": "expansion"
+    },
+    {
+      "type": "ip_changes",
+      "service": "AzureCloud.denmarkeast",
+      "region": "denmarkeast",
+      "system_service": "",
+      "added_prefixes": [
+        "52.123.234.0/24"
+      ],
+      "removed_prefixes": [],
+      "added_count": 1,
+      "removed_count": 0,
+      "coverage": {
+        "ipv4": {
+          "added_addresses": 256,
+          "removed_addresses": 0
+        },
+        "ipv6": {
+          "added_slash64s": 0.0,
+          "removed_slash64s": 0.0
+        }
+      },
+      "classification": "expansion"
+    },
+    {
+      "type": "ip_changes",
+      "service": "AzureCloud.eastus2euap",
+      "region": "eastus2euap",
+      "system_service": "",
+      "added_prefixes": [
+        "2603:1063:56::/56",
+        "52.123.238.0/24",
+        "57.163.124.0/23"
+      ],
+      "removed_prefixes": [],
+      "added_count": 3,
+      "removed_count": 0,
+      "coverage": {
+        "ipv4": {
+          "added_addresses": 768,
+          "removed_addresses": 0
+        },
+        "ipv6": {
+          "added_slash64s": 256.0,
+          "removed_slash64s": 0.0
+        }
+      },
+      "classification": "expansion"
+    },
+    {
+      "type": "ip_changes",
+      "service": "AzureCloud.eastus2",
+      "region": "eastus2",
+      "system_service": "",
+      "added_prefixes": [
+        "9.157.128.0/17"
+      ],
+      "removed_prefixes": [],
+      "added_count": 1,
+      "removed_count": 0,
+      "coverage": {
+        "ipv4": {
+          "added_addresses": 32768,
+          "removed_addresses": 0
+        },
+        "ipv6": {
+          "added_slash64s": 0.0,
+          "removed_slash64s": 0.0
+        }
+      },
+      "classification": "expansion"
+    },
+    {
+      "type": "ip_changes",
+      "service": "AzureCloud.eastus3",
+      "region": "eastus3",
+      "system_service": "",
+      "added_prefixes": [
+        "2603:1061:101a:1c0::/59",
+        "2603:1061:101a:1e0::/60",
+        "2603:1061:101a:1f0::/64",
+        "2603:1063:53::/56",
+        "57.157.27.128/26",
+        "57.157.27.192/27",
+        "57.157.27.224/29"
+      ],
+      "removed_prefixes": [
+        "2603:1061:101a:1c0::/60",
+        "2603:1061:101a:1d0::/61",
+        "2603:1061:101a:1d8::/63",
+        "57.157.27.128/27",
+        "57.157.27.160/28",
+        "57.157.27.176/29",
+        "57.157.27.184/31"
+      ],
+      "added_count": 7,
+      "removed_count": 7,
+      "coverage": {
+        "ipv4": {
+          "added_addresses": 46,
+          "removed_addresses": 0
+        },
+        "ipv6": {
+          "added_slash64s": 279.0,
+          "removed_slash64s": 0.0
+        }
+      },
+      "classification": "expansion"
+    },
+    {
+      "type": "ip_changes",
+      "service": "AzureCloud.eastus",
+      "region": "eastus",
+      "system_service": "",
+      "added_prefixes": [
+        "57.157.104.0/25",
+        "57.157.104.128/28",
+        "57.157.104.144/29",
+        "57.157.104.152/30",
+        "57.157.104.156/31",
+        "9.164.0.0/17"
+      ],
+      "removed_prefixes": [
+        "57.157.104.0/27",
+        "57.157.104.32/28",
+        "57.157.104.48/29",
+        "57.157.104.56/30"
+      ],
+      "added_count": 6,
+      "removed_count": 4,
+      "coverage": {
+        "ipv4": {
+          "added_addresses": 32866,
+          "removed_addresses": 0
+        },
+        "ipv6": {
+          "added_slash64s": 0.0,
+          "removed_slash64s": 0.0
+        }
+      },
+      "classification": "expansion"
+    },
+    {
+      "type": "ip_changes",
+      "service": "AzureCloud.germanywc",
+      "region": "germanywc",
+      "system_service": "",
+      "added_prefixes": [
+        "57.157.61.192/30",
+        "57.157.61.196/31",
+        "57.163.136.0/23",
+        "9.167.0.0/17"
+      ],
+      "removed_prefixes": [
+        "57.157.61.192/31"
+      ],
+      "added_count": 4,
+      "removed_count": 1,
+      "coverage": {
+        "ipv4": {
+          "added_addresses": 33284,
+          "removed_addresses": 0
+        },
+        "ipv6": {
+          "added_slash64s": 0.0,
+          "removed_slash64s": 0.0
+        }
+      },
+      "classification": "expansion"
+    },
+    {
+      "type": "ip_changes",
+      "service": "AzureCloud.indiasouthcentral",
+      "region": "indiasouthcentral",
+      "system_service": "",
+      "added_prefixes": [
+        "2603:1063:50::/56",
+        "52.123.231.0/24"
+      ],
+      "removed_prefixes": [],
+      "added_count": 2,
+      "removed_count": 0,
+      "coverage": {
+        "ipv4": {
+          "added_addresses": 256,
+          "removed_addresses": 0
+        },
+        "ipv6": {
+          "added_slash64s": 256.0,
+          "removed_slash64s": 0.0
+        }
+      },
+      "classification": "expansion"
+    },
+    {
+      "type": "ip_changes",
+      "service": "AzureCloud.israelcentral",
+      "region": "israelcentral",
+      "system_service": "",
+      "added_prefixes": [
+        "52.123.236.0/24"
+      ],
+      "removed_prefixes": [],
+      "added_count": 1,
+      "removed_count": 0,
+      "coverage": {
+        "ipv4": {
+          "added_addresses": 256,
+          "removed_addresses": 0
+        },
+        "ipv6": {
+          "added_slash64s": 0.0,
+          "removed_slash64s": 0.0
+        }
+      },
+      "classification": "expansion"
+    },
+    {
+      "type": "ip_changes",
+      "service": "AzureCloud.italynorth",
+      "region": "italynorth",
+      "system_service": "",
+      "added_prefixes": [
+        "172.133.0.0/16",
+        "2603:1061:100b:1b4::/63",
+        "40.120.135.120/30"
+      ],
+      "removed_prefixes": [
+        "172.133.0.0/17",
+        "2603:1061:100b:1b4::/64",
+        "40.120.135.120/31"
+      ],
+      "added_count": 3,
+      "removed_count": 3,
+      "coverage": {
+        "ipv4": {
+          "added_addresses": 32770,
+          "removed_addresses": 0
+        },
+        "ipv6": {
+          "added_slash64s": 1.0,
+          "removed_slash64s": 0.0
+        }
+      },
+      "classification": "expansion"
+    },
+    {
+      "type": "ip_changes",
+      "service": "AzureCloud.japaneast",
+      "region": "japaneast",
+      "system_service": "",
+      "added_prefixes": [
+        "9.143.0.0/17"
+      ],
+      "removed_prefixes": [],
+      "added_count": 1,
+      "removed_count": 0,
+      "coverage": {
+        "ipv4": {
+          "added_addresses": 32768,
+          "removed_addresses": 0
+        },
+        "ipv6": {
+          "added_slash64s": 0.0,
+          "removed_slash64s": 0.0
+        }
+      },
+      "classification": "expansion"
+    },
+    {
+      "type": "ip_changes",
+      "service": "AzureCloud.malaysiawest",
+      "region": "malaysiawest",
+      "system_service": "",
+      "added_prefixes": [
+        "2603:1061:100d:118::/62",
+        "2603:1061:100d:11c::/63",
+        "40.120.170.64/29",
+        "40.120.170.72/30"
+      ],
+      "removed_prefixes": [
+        "2603:1061:100d:118::/63",
+        "2603:1061:100d:11a::/64",
+        "40.120.170.64/30",
+        "40.120.170.68/31"
+      ],
+      "added_count": 4,
+      "removed_count": 4,
+      "coverage": {
+        "ipv4": {
+          "added_addresses": 6,
+          "removed_addresses": 0
+        },
+        "ipv6": {
+          "added_slash64s": 3.0,
+          "removed_slash64s": 0.0
+        }
+      },
+      "classification": "expansion"
+    },
+    {
+      "type": "ip_changes",
+      "service": "AzureCloud.northcentralus",
+      "region": "northcentralus",
+      "system_service": "",
+      "added_prefixes": [
+        "145.190.214.0/24",
+        "9.164.128.0/17"
+      ],
+      "removed_prefixes": [],
+      "added_count": 2,
+      "removed_count": 0,
+      "coverage": {
+        "ipv4": {
+          "added_addresses": 33024,
+          "removed_addresses": 0
+        },
+        "ipv6": {
+          "added_slash64s": 0.0,
+          "removed_slash64s": 0.0
+        }
+      },
+      "classification": "expansion"
+    },
+    {
+      "type": "ip_changes",
+      "service": "AzureCloud.northeurope",
+      "region": "northeurope",
+      "system_service": "",
+      "added_prefixes": [
+        "40.81.97.156/32",
+        "40.81.97.159/32"
+      ],
+      "removed_prefixes": [],
+      "added_count": 2,
+      "removed_count": 0,
+      "coverage": {
+        "ipv4": {
+          "added_addresses": 2,
+          "removed_addresses": 0
+        },
+        "ipv6": {
+          "added_slash64s": 0.0,
+          "removed_slash64s": 0.0
+        }
+      },
+      "classification": "expansion"
+    },
+    {
+      "type": "ip_changes",
+      "service": "AzureCloud.southcentralus",
+      "region": "southcentralus",
+      "system_service": "",
+      "added_prefixes": [
+        "2603:1030:804:6a0::/60",
+        "2603:1030:804:6b0::/61",
+        "2603:1030:804:6b8::/62",
+        "2603:1030:804:6bc::/64",
+        "57.157.77.0/25",
+        "57.157.77.128/28",
+        "57.157.77.144/29",
+        "9.149.128.0/17"
+      ],
+      "removed_prefixes": [
+        "2603:1030:804:6a0::/62",
+        "2603:1030:804:6a4::/63",
+        "2603:1030:804:6a6::/64",
+        "57.157.77.0/26",
+        "57.157.77.104/30",
+        "57.157.77.64/27",
+        "57.157.77.96/29"
+      ],
+      "added_count": 8,
+      "removed_count": 7,
+      "coverage": {
+        "ipv4": {
+          "added_addresses": 32812,
+          "removed_addresses": 0
+        },
+        "ipv6": {
+          "added_slash64s": 22.0,
+          "removed_slash64s": 0.0
+        }
+      },
+      "classification": "expansion"
+    },
+    {
+      "type": "ip_changes",
+      "service": "AzureCloud.southeastus5",
+      "region": "southeastus5",
+      "system_service": "",
+      "added_prefixes": [
+        "145.190.215.0/24",
+        "2603:1061:1019:130::/62",
+        "2603:1061:1019:134::/64",
+        "57.157.22.120/30",
+        "57.163.130.0/23",
+        "57.163.132.0/23"
+      ],
+      "removed_prefixes": [
+        "2603:1061:1019:130::/63",
+        "2603:1061:1019:132::/64"
+      ],
+      "added_count": 6,
+      "removed_count": 2,
+      "coverage": {
+        "ipv4": {
+          "added_addresses": 1284,
+          "removed_addresses": 0
+        },
+        "ipv6": {
+          "added_slash64s": 2.0,
+          "removed_slash64s": 0.0
+        }
+      },
+      "classification": "expansion"
+    },
+    {
+      "type": "ip_changes",
+      "service": "AzureCloud.spaincentral",
+      "region": "spaincentral",
+      "system_service": "",
+      "added_prefixes": [
+        "2603:1061:1008:160::/60",
+        "2603:1061:1008:170::/61",
+        "2603:1061:1008:178::/63",
+        "40.120.146.0/24",
+        "40.120.147.0/30"
+      ],
+      "removed_prefixes": [
+        "2603:1061:1008:160::/64",
+        "40.120.146.0/25",
+        "40.120.146.128/26",
+        "40.120.146.192/28",
+        "40.120.146.208/31"
+      ],
+      "added_count": 5,
+      "removed_count": 5,
+      "coverage": {
+        "ipv4": {
+          "added_addresses": 50,
+          "removed_addresses": 0
+        },
+        "ipv6": {
+          "added_slash64s": 25.0,
+          "removed_slash64s": 0.0
+        }
+      },
+      "classification": "expansion"
+    },
+    {
+      "type": "ip_changes",
+      "service": "AzureCloud.swedencentral",
+      "region": "swedencentral",
+      "system_service": "",
+      "added_prefixes": [
+        "2603:1063:55::/56",
+        "52.123.237.0/24",
+        "57.157.188.192/29",
+        "9.166.0.0/17"
+      ],
+      "removed_prefixes": [
+        "57.157.188.192/30",
+        "57.157.188.196/31"
+      ],
+      "added_count": 4,
+      "removed_count": 2,
+      "coverage": {
+        "ipv4": {
+          "added_addresses": 33026,
+          "removed_addresses": 0
+        },
+        "ipv6": {
+          "added_slash64s": 256.0,
+          "removed_slash64s": 0.0
+        }
+      },
+      "classification": "expansion"
+    },
+    {
+      "type": "ip_changes",
+      "service": "AzureCloud.uksouth",
+      "region": "uksouth",
+      "system_service": "",
+      "added_prefixes": [
+        "57.157.41.100/31"
+      ],
+      "removed_prefixes": [],
+      "added_count": 1,
+      "removed_count": 0,
+      "coverage": {
+        "ipv4": {
+          "added_addresses": 2,
+          "removed_addresses": 0
+        },
+        "ipv6": {
+          "added_slash64s": 0.0,
+          "removed_slash64s": 0.0
+        }
+      },
+      "classification": "expansion"
+    },
+    {
+      "type": "ip_changes",
+      "service": "AzureCloud.westeurope",
+      "region": "westeurope",
+      "system_service": "",
+      "added_prefixes": [
+        "40.81.97.157/32",
+        "40.81.97.160/32"
+      ],
+      "removed_prefixes": [],
+      "added_count": 2,
+      "removed_count": 0,
+      "coverage": {
+        "ipv4": {
+          "added_addresses": 2,
+          "removed_addresses": 0
+        },
+        "ipv6": {
+          "added_slash64s": 0.0,
+          "removed_slash64s": 0.0
+        }
+      },
+      "classification": "expansion"
+    },
+    {
+      "type": "ip_changes",
+      "service": "AzureCloud.westus2",
+      "region": "westus2",
+      "system_service": "",
+      "added_prefixes": [
+        "57.157.176.0/25",
+        "57.157.176.128/31",
+        "57.163.126.0/23"
+      ],
+      "removed_prefixes": [
+        "57.157.176.0/27",
+        "57.157.176.32/30",
+        "57.157.176.36/31"
+      ],
+      "added_count": 3,
+      "removed_count": 3,
+      "coverage": {
+        "ipv4": {
+          "added_addresses": 604,
+          "removed_addresses": 0
+        },
+        "ipv6": {
+          "added_slash64s": 0.0,
+          "removed_slash64s": 0.0
+        }
+      },
+      "classification": "expansion"
+    },
+    {
+      "type": "ip_changes",
+      "service": "AzureCloud.westus3",
+      "region": "westus3",
+      "system_service": "",
+      "added_prefixes": [
+        "145.190.90.0/24",
+        "57.157.131.0/25",
+        "57.157.131.128/26",
+        "57.157.131.192/30",
+        "57.163.128.0/23",
+        "9.157.0.0/17"
+      ],
+      "removed_prefixes": [
+        "57.157.131.0/26",
+        "57.157.131.112/29",
+        "57.157.131.120/30",
+        "57.157.131.124/31",
+        "57.157.131.64/27",
+        "57.157.131.96/28"
+      ],
+      "added_count": 6,
+      "removed_count": 6,
+      "coverage": {
+        "ipv4": {
+          "added_addresses": 33606,
+          "removed_addresses": 0
+        },
+        "ipv6": {
+          "added_slash64s": 0.0,
+          "removed_slash64s": 0.0
+        }
+      },
+      "classification": "expansion"
+    },
+    {
+      "type": "ip_changes",
+      "service": "AzureCloud.westus",
+      "region": "westus",
+      "system_service": "",
+      "added_prefixes": [
+        "40.81.97.158/32",
+        "40.81.97.161/32"
+      ],
+      "removed_prefixes": [],
+      "added_count": 2,
+      "removed_count": 0,
+      "coverage": {
+        "ipv4": {
+          "added_addresses": 2,
+          "removed_addresses": 0
+        },
+        "ipv6": {
+          "added_slash64s": 0.0,
+          "removed_slash64s": 0.0
+        }
+      },
+      "classification": "expansion"
+    },
+    {
+      "type": "ip_changes",
+      "service": "AzureCloud",
+      "region": "",
+      "system_service": "",
+      "added_prefixes": [
+        "2603:1063:4f::/56",
+        "2603:1063:50::/56",
+        "2603:1063:51::/56",
+        "2603:1063:52::/56",
+        "2603:1063:53::/56",
+        "2603:1063:54::/56",
+        "2603:1063:55::/56",
+        "2603:1063:56::/56",
+        "2603:1063:57::/56",
+        "52.123.230.0/23",
+        "52.123.232.0/21"
+      ],
+      "removed_prefixes": [],
+      "added_count": 11,
+      "removed_count": 0,
+      "coverage": {
+        "ipv4": {
+          "added_addresses": 2560,
+          "removed_addresses": 0
+        },
+        "ipv6": {
+          "added_slash64s": 2304.0,
+          "removed_slash64s": 0.0
+        }
+      },
+      "classification": "expansion"
+    }
+  ],
+  "total_changes": 45,
+  "metadata_changes": [],
+  "generated_at": "2026-12-23T12:23:31.587904+00:00",
+  "metadata": {
+    "version": "2026.12.21",
+    "date_published": "12/22/2026",
+    "date_published_source": "download_page",
+    "source_url": "https://download.microsoft.com/download/7/1/d/71d86715-5596-4529-9b13-da13a5de5b63/ServiceTags_Public_20261221.json",
+    "content_sha256": "110f27c7a1dc696786a7c86a74a3019992583227fcfcfe007afec11fdcd3b66c",
+    "retrieved_at": "2026-12-23T12:23:31.022759+00:00"
+  },
+  "comparison": {
+    "previous_snapshot": "2026-12-16",
+    "current_snapshot": "2026-12-23",
+    "previous_change_number": 431,
+    "current_change_number": 432,
+    "skipped_change_numbers": [],
+    "reproducible": true,
+    "previous_membership_total": 100883,
+    "current_membership_total": 100978,
+    "added_memberships": 150,
+    "removed_memberships": 55,
+    "net_memberships": 95,
+    "balanced": true,
+    "coverage": {
+      "ipv4": {
+        "added_addresses": 472528,
+        "removed_addresses": 0
+      },
+      "ipv6": {
+        "added_slash64s": 4690.0,
+        "removed_slash64s": 0.0
+      }
+    }
+  }
+}
